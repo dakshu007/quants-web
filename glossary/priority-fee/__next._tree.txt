@@ -3,4 +3,4 @@
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"priority-fee","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"glossary","h":262208,"c":"$Q2"}]]
-0:{"b":"WanUIVEvHCT3a-Qztq_0x","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"WXmbfJ1y-gBbCpFjPWVkN","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

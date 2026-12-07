@@ -2,4 +2,4 @@
 :HL["/quants-web/_next/static/media/google_sans_latin-s.p.20r9ojruem9mg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"slug","t":"d","k":"pump-fun-trading-bot","s":[".well-known","api","blog","changelog","compare","contact","docs","faq","features","glossary","how-it-works","llms-full.txt","llms.txt","md","md-bundle.json","pricing","privacy","security","skills","strategy-library","terms","tools"]},"h":131136,"c":"$Q2"}]]
-0:{"b":"WanUIVEvHCT3a-Qztq_0x","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"WXmbfJ1y-gBbCpFjPWVkN","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
