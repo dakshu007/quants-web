@@ -1,0 +1,149 @@
+# Quants
+
+> Quants (quants.sh) is a Solana trading bot platform. You describe a strategy in plain English, an AI assistant writes it as rules you can read, and you test it on paper before you deploy it live.
+
+Last updated: 2026-12-07. Add .md to the address of any page for a plain-text version.
+
+## Key facts
+
+- Product: Quants, at quants.sh. The web app is at https://app.quants.sh/
+- Operator: CLR3 Ventures Inc., Ontario, Canada
+- What it is: a no-code Solana trading bot platform with an AI strategy builder, token screener, backtesting, paper trading and live bots
+- Who it is for: people who want to write trading rules in plain English, read them, and test them before using real money
+- Who it is not for: people who want sniping, copy trading or shorting
+- Markets: Pump.fun, PumpSwap, Meteora and Meteora DBC for screening. Live trading is on Pump.fun and PumpSwap by default
+- Price: free plan, then $15, $39 and $99 a month. 1% of net profit per closed live trade, never on losses
+- Paper and live are separate: paper uses pretend money, live uses real money
+- Sign-in: one signed message from a Solana wallet, with no password or email
+- Custody: live bots trade from a dedicated live wallet whose keys the service holds. It is not self-custodial. Withdrawals go only to the sign-in wallet
+- AI limits: the assistant writes and explains rules. It cannot deploy, trade or move funds
+- Contact: support@mail.quants.sh
+
+## Pricing (US dollars)
+
+- Free: $0. Backtests: 3 a month, last 7 days. Live bots: 1. Paper trading: unlimited. Indicators: Basic. AI credit: $1 a month (provisional). Support: Community.
+- Starter: $15 a month or $149 a year (about $12 a month). Backtests: 30 a month, full history. Live bots: 3. Paper trading: unlimited. Indicators: Basic + RSI. AI credit: $3 a month (provisional). Support: Email.
+- Pro: $39 a month or $349 a year (about $29 a month). Backtests: unlimited, full history. Live bots: 10. Paper trading: unlimited. Indicators: All 40+. AI credit: $8 a month (provisional). Support: Priority email.
+- Max: $99 a month or $899 a year (about $75 a month). Backtests: unlimited, full history. Live bots: 50. Paper trading: unlimited. Indicators: All 40+. AI credit: $25 a month (provisional). Python SDK bots, Data API and MCP access. Support: Priority + onboarding call.
+- Enterprise: custom, from $499 a month. Contact support@mail.quants.sh.
+
+Every plan includes: Market screener, AI strategy assistant, /explain and /tighten, Unlimited paper trading.
+
+Profit fee on live trades, every plan: 1% of net profit per closed trade, never on losses. For each closed live trade, net profit is what you got back minus what you put in, after the network and venue fees of that trade. If that is zero or less, there is no fee. Each trade counts on its own, so a loss on one trade does not reduce the fee on another.
+
+AI credit amounts are provisional and may change when we confirm running costs.
+
+## Features
+
+- [AI strategy builder](https://quants.sh/features/ai-strategy-builder): Say it in plain English. Get rules you can read. ([Markdown](https://quants.sh/features/ai-strategy-builder.md))
+- [Market screener](https://quants.sh/features/market-screener): Trending, new and moving tokens on four venues. ([Markdown](https://quants.sh/features/market-screener.md))
+- [Technical indicators](https://quants.sh/features/technical-indicators): 40+ indicators as bot rules, from RSI to MACD. ([Markdown](https://quants.sh/features/technical-indicators.md))
+- [Backtesting](https://quants.sh/features/backtesting): Replay your rules on swaps that really happened. ([Markdown](https://quants.sh/features/backtesting.md))
+- [Paper trading](https://quants.sh/features/paper-trading): Live market data, pretend money. Free. ([Markdown](https://quants.sh/features/paper-trading.md))
+- [Live trading](https://quants.sh/features/live-trading): You press Deploy. You can stop it any time. ([Markdown](https://quants.sh/features/live-trading.md))
+- [Risk controls](https://quants.sh/features/risk-controls): Stops, targets and limits on every strategy. ([Markdown](https://quants.sh/features/risk-controls.md))
+- [Performance tracking](https://quants.sh/features/performance-tracking): Every order, position and reason in one place. ([Markdown](https://quants.sh/features/performance-tracking.md))
+
+## Main pages
+
+- [How it works](https://quants.sh/how-it-works): The eight steps from wallet sign-in to stopping a bot ([Markdown](https://quants.sh/how-it-works.md))
+- [Pricing](https://quants.sh/pricing): Plans, limits, launch offers and the profit fee ([Markdown](https://quants.sh/pricing.md))
+- [Security](https://quants.sh/security): Wallets, keys, withdrawals and what can go wrong ([Markdown](https://quants.sh/security.md))
+- [FAQ](https://quants.sh/faq): Short answers to common questions ([Markdown](https://quants.sh/faq.md))
+- [Contact](https://quants.sh/contact): Support topics and email
+
+## Use cases
+
+- [AI crypto trading bot](https://quants.sh/ai-crypto-trading-bot): AI writes the rules. It never places the trade. ([Markdown](https://quants.sh/ai-crypto-trading-bot.md))
+- [Pump.fun trading bot](https://quants.sh/pump-fun-trading-bot): Rules that watch every launch, so you do not have to. ([Markdown](https://quants.sh/pump-fun-trading-bot.md))
+- [Memecoin trading bot](https://quants.sh/memecoin-trading-bot): Keep the plan when the chart gets exciting. ([Markdown](https://quants.sh/memecoin-trading-bot.md))
+- [Free Solana trading bot](https://quants.sh/free-solana-trading-bot): What $0 includes, and what it does not. ([Markdown](https://quants.sh/free-solana-trading-bot.md))
+- [Crypto paper trading](https://quants.sh/crypto-paper-trading): Live prices, pretend money, real lessons. ([Markdown](https://quants.sh/crypto-paper-trading.md))
+- [ChatGPT or Claude trading bot](https://quants.sh/chatgpt-trading-bot): Use your AI to think. Let rules trade. ([Markdown](https://quants.sh/chatgpt-trading-bot.md))
+
+## Free tools, no account
+
+- [Memecoin backtester](https://quants.sh/tools/backtest): Test entry and exit rules on real Solana prices. ([Markdown](https://quants.sh/tools/backtest.md))
+- [New Pump.fun tokens](https://quants.sh/tools/new-pump-fun-tokens): A live list of launches, with volume and trades. ([Markdown](https://quants.sh/tools/new-pump-fun-tokens.md))
+- [Profit and fee calculator](https://quants.sh/tools/crypto-profit-calculator): Compare bot fees on your own numbers. ([Markdown](https://quants.sh/tools/crypto-profit-calculator.md))
+- [Position size calculator](https://quants.sh/tools/position-size-calculator): How much to buy, from what you can afford to lose. ([Markdown](https://quants.sh/tools/position-size-calculator.md))
+- [RSI calculator](https://quants.sh/tools/rsi-calculator): RSI from your own prices, and the price that moves it. ([Markdown](https://quants.sh/tools/rsi-calculator.md))
+
+## Comparisons, with sources (checked 7 December 2026)
+
+- [Quants vs Axiom](https://quants.sh/compare/quants-vs-axiom): Trade by hand faster, or let written rules trade. ([Markdown](https://quants.sh/compare/quants-vs-axiom.md))
+- [Quants vs GMGN](https://quants.sh/compare/quants-vs-gmgn): Copy other wallets, or follow your own rules. ([Markdown](https://quants.sh/compare/quants-vs-gmgn.md))
+- [Quants vs BullX](https://quants.sh/compare/quants-vs-bullx): Check whether BullX is trading before you compare. ([Markdown](https://quants.sh/compare/quants-vs-bullx.md))
+- [Quants vs Photon](https://quants.sh/compare/quants-vs-photon): What we could and could not confirm about Photon. ([Markdown](https://quants.sh/compare/quants-vs-photon.md))
+- [Quants vs Trojan](https://quants.sh/compare/quants-vs-trojan): Telegram trading, or a strategy you can test. ([Markdown](https://quants.sh/compare/quants-vs-trojan.md))
+- [Quants vs 3Commas](https://quants.sh/compare/quants-vs-3commas): Exchange bots, or on-chain Solana rules. ([Markdown](https://quants.sh/compare/quants-vs-3commas.md))
+
+## Documentation
+
+- [Quick start](https://quants.sh/docs/quick-start): From sign-in to a running paper strategy. ([Markdown](https://quants.sh/docs/quick-start.md))
+- [Strategy rules reference](https://quants.sh/docs/strategy-rules): Every rule a strategy can hold, with its limits. ([Markdown](https://quants.sh/docs/strategy-rules.md))
+- [Writing good prompts](https://quants.sh/docs/writing-prompts): How to say it so the rules come out right. ([Markdown](https://quants.sh/docs/writing-prompts.md))
+- [Reading a backtest](https://quants.sh/docs/reading-a-backtest): What the numbers mean, and when not to trust them. ([Markdown](https://quants.sh/docs/reading-a-backtest.md))
+- [Running on paper](https://quants.sh/docs/paper-trading-guide): What paper trading does and leaves out. ([Markdown](https://quants.sh/docs/paper-trading-guide.md))
+- [Going live](https://quants.sh/docs/going-live): The checklist before you use real money. ([Markdown](https://quants.sh/docs/going-live.md))
+- [Troubleshooting](https://quants.sh/docs/troubleshooting): When nothing trades, or something looks wrong. ([Markdown](https://quants.sh/docs/troubleshooting.md))
+- [API and MCP](https://quants.sh/docs/api-and-mcp): Read market data from code or from an AI tool. ([Markdown](https://quants.sh/docs/api-and-mcp.md))
+- [Pump.fun API](https://quants.sh/pump-fun-api): New tokens, candles and trades in your own code. ([Markdown](https://quants.sh/pump-fun-api.md))
+
+## Money, safety and risk
+
+- [How live trading works](https://quants.sh/how-live-trading-works): What happens between Deploy and a filled trade. ([Markdown](https://quants.sh/how-live-trading-works.md))
+- [Fees explained](https://quants.sh/fees): Every cost of a live trade, and who gets it. ([Markdown](https://quants.sh/fees.md))
+- [Risk disclosure](https://quants.sh/risk-disclosure): What can go wrong, in plain words. ([Markdown](https://quants.sh/risk-disclosure.md))
+
+## Strategy library
+
+- [All 27 strategies](https://quants.sh/strategy-library): Example rules with their weak points. Not advice ([Markdown](https://quants.sh/strategy-library.md))
+
+## Glossary
+
+- [All 84 terms](https://quants.sh/glossary): Short definitions of trading terms ([Markdown](https://quants.sh/glossary.md))
+
+## Guides
+
+- [7 best Solana trading bots in 2026, compared from their own docs](https://quants.sh/blog/best-solana-trading-bots): The best Solana trading bot depends on the job. Axiom suits active manual traders, Trojan and BONKbot suit Telegram users, GMGN suits copy trading, Maestro and Banana Gun suit sniping, and Quants suits people who want to write rules in plain English and test them first. Most charge about 1% on every buy and every sell. ([Markdown](https://quants.sh/blog/best-solana-trading-bots.md))
+- [6 best AI trading bots in 2026, and what the AI really does](https://quants.sh/blog/best-ai-trading-bots): The best AI trading bots use AI to write, explain or set up a strategy, not to predict prices. Quants and Circuit turn plain English into rules or code you can read. 3Commas, Bitsgap and Coinrule add AI to bots for large exchanges. Banana Gun lets an assistant trade on Solana. No AI can promise profit. ([Markdown](https://quants.sh/blog/best-ai-trading-bots.md))
+- [Pump.fun fees in 2026: what a trade or a bot really costs](https://quants.sh/blog/pump-fun-fees): Pump.fun fees are 1.25% of every trade on the bonding curve, and 1.25% falling to 0.30% on PumpSwap as a coin grows. You pay when you buy and when you sell. With a bot or website fee on top, the price often has to rise 3% to 5% before you break even. ([Markdown](https://quants.sh/blog/pump-fun-fees.md))
+
+## Common questions
+
+### What is Quants?
+
+Quants is a Solana trading bot platform at quants.sh. You describe a strategy in plain English, an AI assistant writes it as rules you can read, and you test it on paper before you decide to run it with real money.
+
+### Do I need to know how to code?
+
+No. You describe what to buy, how much and when to sell. The assistant writes the rules and explains each one. You can also edit the rules yourself.
+
+### Can the AI trade without asking me?
+
+No. The assistant can research, write and explain strategies. It cannot deploy a strategy, place a trade or move funds. You press Deploy. After that, the bot follows its rules without asking again until you stop it.
+
+### Who holds my funds when a bot trades live?
+
+Live bots trade from a dedicated live wallet whose keys are held by the service. It is not self-custody. It is separate from the wallet you sign in with, so fund it only with what you are prepared to trade.
+
+### Will a Quants bot make me money?
+
+Nobody can promise that. Quants runs the rules you choose, and those rules can lose money. You can lose everything you trade with, so start on paper and only use money you can afford to lose.
+
+### Can I try Quants for free?
+
+Yes. The Free plan costs $0. It includes the screener, the AI assistant, unlimited paper trading, three backtests a month and one live bot. No money moves on paper.
+
+## Optional
+
+- [Full text for AI tools](https://quants.sh/llms-full.txt): Every feature page, answer and guide in one file
+- [Skill for AI agents](https://quants.sh/skills/quants/SKILL.md): How to answer questions about Quants accurately
+- [Changelog](https://quants.sh/changelog): What changed and when
+- [Terms](https://quants.sh/terms)
+- [Privacy](https://quants.sh/privacy)
+
+## Risk
+
+Trading digital assets is risky and you can lose all the money you trade with. Nothing on this site is financial advice. Backtests and paper trading do not predict live results. Token names, prices and trades shown on this site are invented examples, except where a tool says that its data is live or recorded.

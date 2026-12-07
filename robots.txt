@@ -1,0 +1,22 @@
+User-Agent: *
+Allow: /
+
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: ClaudeBot
+User-Agent: Claude-SearchBot
+User-Agent: Claude-User
+User-Agent: PerplexityBot
+User-Agent: Perplexity-User
+User-Agent: Google-Extended
+User-Agent: Applebot-Extended
+User-Agent: Bingbot
+User-Agent: DeepSeekBot
+User-Agent: Meta-ExternalAgent
+User-Agent: MistralAI-User
+User-Agent: Amazonbot
+User-Agent: CCBot
+Allow: /
+
+Sitemap: https://quants.sh/sitemap.xml

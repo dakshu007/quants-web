@@ -1,0 +1,5 @@
+:HL["/quants-web/_next/static/media/22a701959b157a82-s.p.2o7m9ogm38dql.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/quants-web/_next/static/media/google_sans_latin-s.p.20r9ojruem9mg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"security","h":64,"c":"$Q2"}]]
+0:{"b":"hDB5upOzVblnI37nubgeW","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
