@@ -1,4 +1,4 @@
-:HL["/quants-web/_next/static/chunks/42ofet62kaa7r.css","style"]
+:HL["/quants-web/_next/static/chunks/0qvm1ny5e1_qj.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":64,"c":"$Q2"}]]
-0:{"b":"g7OTgi6xMUCMO6UYL2GFQ","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
+0:{"b":"OlDwbtb12Y9Ho1vSnlYg-","t":{"t":{"s":"","h":16,"c":"$Q1"}}}
