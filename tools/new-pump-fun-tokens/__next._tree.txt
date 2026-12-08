@@ -1,7 +1,7 @@
-:HL["/quants-web/_next/static/chunks/0qvm1ny5e1_qj.css","style"]
+:HL["/quants-web/_next/static/chunks/13vxazieqj5li.css","style"]
 :HL["/quants-web/_next/static/media/22a701959b157a82-s.p.2o7m9ogm38dql.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/quants-web/_next/static/media/google_sans_latin-s.p.20r9ojruem9mg.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 3:[["children",{"s":"__PAGE__","h":160}]]
 2:[["children",{"s":{"n":"slug","t":"d","k":"new-pump-fun-tokens","s":[]},"h":131168,"c":"$Q3"}]]
 1:[["children",{"s":"tools","h":262208,"c":"$Q2"}]]
-0:{"b":"OlDwbtb12Y9Ho1vSnlYg-","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}
+0:{"b":"oGrSaQwNNX3MC-WvT0nT5","t":{"t":{"s":"","h":262160,"c":"$Q1"}}}

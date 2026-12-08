@@ -1,18 +1,18 @@
-# Quants: the Solana AI trading bot with rules you can read
+# Quants: turn any trading idea into an AI trading bot
 
-> Build an AI trading bot for Solana in plain English. Read every rule, test it free on paper, then go live when you decide. No code needed.
+> Turn any trading idea into an AI trading bot for Solana. Say it in plain English, test it free on paper, then go live when you decide. No code.
 
 Web page: https://quants.sh/
 Last updated: 2026-12-07
 
-Quants (quants.sh) is a Solana trading bot platform. You describe a strategy in plain English, an AI assistant writes it as rules you can read, and you test it on paper before you deploy it live.
+Quants (quants.sh) is an AI bot builder for Solana traders. You describe a trading idea in plain English, the AI builds it into a trading bot with rules you can read, and you test it on paper before you deploy it live.
 
 ## Key facts
 
 - Product: Quants, at quants.sh. The web app is at https://app.quants.sh/
 - Operator: CLR3 Ventures Inc., Ontario, Canada
-- What it is: a no-code Solana trading bot platform with an AI strategy builder, token screener, backtesting, paper trading and live bots
-- Who it is for: people who want to write trading rules in plain English, read them, and test them before using real money
+- What it is: a no-code AI bot builder for Solana: describe a trading idea and get a bot, with a token screener, backtesting, paper trading and live bots
+- Who it is for: people with trading ideas who want to turn them into a bot in plain English, read what it will do, and test it before using real money
 - Who it is not for: people who want sniping, copy trading or shorting
 - Markets: Pump.fun, PumpSwap, Meteora and Meteora DBC for screening. Live trading is on Pump.fun and PumpSwap by default
 - Price: free plan, then $15, $39 and $99 a month. 1% of net profit per closed live trade, never on losses
@@ -37,7 +37,7 @@ Quants (quants.sh) is a Solana trading bot platform. You describe a strategy in 
 
 ### What is Quants?
 
-Quants is a Solana trading bot platform at quants.sh. You describe a strategy in plain English, an AI assistant writes it as rules you can read, and you test it on paper before you decide to run it with real money.
+Quants is an AI bot builder for Solana traders, at quants.sh. You describe a trading idea in plain English and the AI builds it into a bot with rules you can read. You test it on paper before you decide to run it with real money.
 
 ### Do I need to know how to code?
 

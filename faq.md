@@ -9,7 +9,7 @@ Last updated: 2026-12-07
 
 ### What is Quants?
 
-Quants is a Solana trading bot platform at quants.sh. You describe a strategy in plain English, an AI assistant writes it as rules you can read, and you test it on paper before you decide to run it with real money.
+Quants is an AI bot builder for Solana traders, at quants.sh. You describe a trading idea in plain English and the AI builds it into a bot with rules you can read. You test it on paper before you decide to run it with real money.
 
 ### Do I need to know how to code?
 
